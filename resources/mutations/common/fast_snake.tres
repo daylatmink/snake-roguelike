@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://bfl70grjso06u"]
+
+[ext_resource type="Resource" uid="uid://cukko6jdm3nxl" path="res://resources/mutations/effects/SNAKE_SPEEDX1.2.tres" id="1_kp6ap"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_uf2mi"]
+
+[resource]
+script = ExtResource("1_uf2mi")
+id = "fast_snake"
+name = "Fast Snake"
+description = "Snake speed +20%"
+max_stack = 0
+rarity = 0
+dna_cost = 2
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_kp6ap")])

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://bsgkvyy5pvoea"]
+
+[ext_resource type="Resource" uid="uid://d3a11g0pt6hta" path="res://resources/mutations/effects/SNAKE_START_LENGTH-1.tres" id="1_0s0g6"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_rrrb7"]
+[ext_resource type="Resource" uid="uid://dnhic1k1pwgx" path="res://resources/mutations/effects/SCORE_BONUS_ALL +1.tres" id="2_whny6"]
+
+[resource]
+script = ExtResource("1_rrrb7")
+id = "shedding_skin"
+name = "Shedding Skin"
+description = "Lose 3 length at level start, gain +2 score per apple"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 1
+dna_cost = 10
+weight = 50
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_0s0g6"), ExtResource("2_whny6"), ExtResource("1_0s0g6"), ExtResource("1_0s0g6"), ExtResource("2_whny6")])

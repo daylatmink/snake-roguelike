@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="MutationEffect" load_steps=2 format=3 uid="uid://jf7sdo5tqdbk"]
+
+[ext_resource type="Script" path="res://scripts/mutation_effect.gd" id="1_umvrf"]
+
+[resource]
+script = ExtResource("1_umvrf")
+effect_type = 2
+effect_value = 2.0
+effect_value_2 = 0.0

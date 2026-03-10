@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://dvsv0h04ooq3t"]
+
+[ext_resource type="Resource" uid="uid://jf7sdo5tqdbk" path="res://resources/mutations/effects/APPLE_SPAWN_CAP+2.tres" id="1_cb861"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_vde2f"]
+[ext_resource type="Resource" uid="uid://d3oeej14u3axd" path="res://resources/mutations/effects/SNAKE_SPEEDX1.5.tres" id="2_xwhae"]
+
+[resource]
+script = ExtResource("1_vde2f")
+id = "speedy_and_greedy"
+name = "Speedy and greedy"
+description = "Apple spawn cap +2 but speed +50%"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 1
+dna_cost = 5
+weight = 50
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_cb861"), ExtResource("2_xwhae")])

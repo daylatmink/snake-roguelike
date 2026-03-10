@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://1uqlkcdeytiy"]
+
+[ext_resource type="Resource" uid="uid://dov4pf7ebp6is" path="res://resources/mutations/effects/SNAKE_GROW_DIVISOR+1.tres" id="1_3ue2p"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_d6bvv"]
+
+[resource]
+script = ExtResource("1_d6bvv")
+id = "tiny_snake"
+name = "Tiny snake"
+description = "Every 2 apples increase length by 1 instead of 1 apple"
+max_stack = 2
+required_mutations = Array[String]([])
+rarity = 0
+dna_cost = 7
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_3ue2p")])

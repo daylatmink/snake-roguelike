@@ -1,0 +1,48 @@
+[gd_scene load_steps=2 format=3 uid="uid://ccw7spfy7ik3u"]
+
+[ext_resource type="Script" path="res://scripts/game_over_screen.gd" id="1_lcyp5"]
+
+[node name="GameOverScreen" type="CanvasLayer"]
+script = ExtResource("1_lcyp5")
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -46.0
+offset_top = -56.0
+offset_right = 46.0
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Score: 0"
+horizontal_alignment = 1
+
+[node name="LevelReachedLabel" type="Label" parent="Panel/VBox"]
+layout_mode = 2
+text = "Level: 1"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="Panel/VBox"]
+layout_mode = 2
+text = "Chơi lại"

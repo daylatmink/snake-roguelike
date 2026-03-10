@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://c81s4pwt4rp38"]
+
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_7u7yg"]
+[ext_resource type="Resource" uid="uid://bt1ge4csbc5b0" path="res://resources/mutations/effects/SNAKE_LENGTH_MULTIPLIERx0.8.tres" id="1_lf8wm"]
+[ext_resource type="Resource" uid="uid://cukko6jdm3nxl" path="res://resources/mutations/effects/SNAKE_SPEEDX1.2.tres" id="2_2nvdi"]
+
+[resource]
+script = ExtResource("1_7u7yg")
+id = "smol"
+name = "Smol"
+description = "decrease length by 20% but inccrease speed by 20%"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 1
+dna_cost = 7
+weight = 50
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_lf8wm"), ExtResource("2_2nvdi")])

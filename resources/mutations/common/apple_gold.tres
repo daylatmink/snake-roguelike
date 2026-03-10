@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://clotrjshsxqmj"]
+
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_82w3g"]
+[ext_resource type="Resource" uid="uid://xhxbvwlcsy8i" path="res://resources/mutations/effects/UNLOCK_GOLD.tres" id="1_f05gn"]
+
+[resource]
+script = ExtResource("1_82w3g")
+id = "apple_gold"
+name = "Gold apple"
+description = "Add Gold Apple to apple pool"
+max_stack = 1
+required_mutations = Array[String]([])
+rarity = 0
+dna_cost = 5
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_f05gn")])

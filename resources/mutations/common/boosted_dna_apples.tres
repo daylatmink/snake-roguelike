@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://b581dqihxrqan"]
+
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_18pxu"]
+[ext_resource type="Resource" uid="uid://c6k1gvlumrtud" path="res://resources/mutations/effects/DNA_BONUS_DNA_APPLE+2.tres" id="1_uhq4g"]
+
+[resource]
+script = ExtResource("1_18pxu")
+id = "boosted_dna_apple"
+name = "Boosted DNA apple"
+description = "Increasy DNA per DNA apple by 2"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 0
+dna_cost = 10
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_uhq4g")])

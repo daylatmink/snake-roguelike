@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://8a0quk3ip4dl"]
+
+[ext_resource type="Resource" uid="uid://dwmh6rf72bm3q" path="res://resources/mutations/effects/SNAKE_LENGTH_MULTIPLIERX1.2.tres" id="1_ewiwm"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_qyyh8"]
+[ext_resource type="Resource" uid="uid://q6vmb41qki46" path="res://resources/mutations/effects/DNA_BONUS_PER_APPLE+2.tres" id="2_gmj6o"]
+
+[resource]
+script = ExtResource("1_qyyh8")
+id = "overgrown"
+name = "Overgrown"
+description = "Every apple gives +2 extra DNA but increase snake length by 50%"
+max_stack = 1
+required_mutations = Array[String]([])
+rarity = 1
+dna_cost = 7
+weight = 50
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_ewiwm"), ExtResource("2_gmj6o")])

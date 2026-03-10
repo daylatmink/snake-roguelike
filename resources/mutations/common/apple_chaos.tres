@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://bwidkhly5v4th"]
+
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_a62p2"]
+[ext_resource type="Resource" uid="uid://dg5vgvitr4k3u" path="res://resources/mutations/effects/UNLOCK_SPEED.tres" id="1_dfud6"]
+
+[resource]
+script = ExtResource("1_a62p2")
+id = "apple_chaos"
+name = "Apple Chaos"
+description = "Add Speed Apple to apple pool"
+max_stack = 1
+required_mutations = Array[String]([])
+rarity = null
+dna_cost = 2
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_dfud6")])

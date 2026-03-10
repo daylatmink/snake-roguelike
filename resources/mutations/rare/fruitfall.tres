@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://coiog6vup1l25"]
+
+[ext_resource type="Resource" uid="uid://jf7sdo5tqdbk" path="res://resources/mutations/effects/APPLE_SPAWN_CAP+2.tres" id="1_ej28w"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_h8er2"]
+[ext_resource type="Resource" uid="uid://cpuy3fvp4f1ct" path="res://resources/mutations/effects/APPLE_SPAWN_CAP+1.tres" id="2_7vt8i"]
+
+[resource]
+script = ExtResource("1_h8er2")
+id = "fruitfall"
+name = "Fruitfall"
+description = "Apple spawn cap +5"
+max_stack = 1
+required_mutations = Array[String]([])
+rarity = 2
+dna_cost = 15
+weight = 15
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_ej28w"), ExtResource("1_ej28w"), ExtResource("2_7vt8i")])

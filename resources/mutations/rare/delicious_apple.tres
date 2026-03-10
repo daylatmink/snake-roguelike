@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://tunhm8eqgjiw"]
+
+[ext_resource type="Resource" uid="uid://bn746jwpoqonn" path="res://resources/mutations/effects/SCORE_MULTX2.tres" id="1_7x24d"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_4686x"]
+
+[resource]
+script = ExtResource("1_4686x")
+id = "delicious_apple"
+name = "Delicious apple"
+description = "x2 point get from apples"
+max_stack = 1
+required_mutations = Array[String]([])
+rarity = 2
+dna_cost = 20
+weight = 20
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_7x24d")])

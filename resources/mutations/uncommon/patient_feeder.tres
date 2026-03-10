@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=4 format=3 uid="uid://0om5vq4icv5k"]
+
+[ext_resource type="Resource" uid="uid://dov4pf7ebp6is" path="res://resources/mutations/effects/SNAKE_GROW_DIVISOR+1.tres" id="1_h71bl"]
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_jtbvc"]
+[ext_resource type="Resource" uid="uid://5ld8oxl1kpip" path="res://resources/mutations/effects/SCORE_BONUS_NORMAL+1.tres" id="2_aqnaq"]
+
+[resource]
+script = ExtResource("1_jtbvc")
+id = "patient_feeder"
+name = "Patient Feeder"
+description = "Every 2 apples increase length by 1 instead of 1 apple, normal apple point +1"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 0
+dna_cost = 12
+weight = 50
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_h71bl"), ExtResource("2_aqnaq")])

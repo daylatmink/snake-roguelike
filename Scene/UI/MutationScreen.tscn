@@ -1,0 +1,65 @@
+[gd_scene load_steps=3 format=3 uid="uid://bxvumk7i3dc4l"]
+
+[ext_resource type="Script" path="res://scripts/mutation_screen.gd" id="1_rbckb"]
+[ext_resource type="PackedScene" uid="uid://c6p1d01qot2sm" path="res://Scene/UI/MutationCard.tscn" id="2_wntr6"]
+
+[node name="MutationScreen" type="CanvasLayer"]
+visible = false
+script = ExtResource("1_rbckb")
+card_scene = ExtResource("2_wntr6")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Control/CenterContainer"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Control/CenterContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -45.5
+offset_top = -20.0
+offset_right = 45.5
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="CardContainer" type="HBoxContainer" parent="Control/CenterContainer/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="ButtonRow" type="HBoxContainer" parent="Control/CenterContainer/Panel/VBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="RerollButton" type="Button" parent="Control/CenterContainer/Panel/VBox/ButtonRow"]
+layout_mode = 2
+icon_alignment = 1
+
+[node name="ContinueButton" type="Button" parent="Control/CenterContainer/Panel/VBox/ButtonRow"]
+layout_mode = 2
+text = "Continue"
+icon_alignment = 1

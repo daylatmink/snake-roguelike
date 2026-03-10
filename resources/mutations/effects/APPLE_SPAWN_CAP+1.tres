@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="MutationEffect" load_steps=2 format=3 uid="uid://cpuy3fvp4f1ct"]
+
+[ext_resource type="Script" path="res://scripts/mutation_effect.gd" id="1_s5x5a"]
+
+[resource]
+script = ExtResource("1_s5x5a")
+effect_type = 2
+effect_value = 1.0
+effect_value_2 = 0.0

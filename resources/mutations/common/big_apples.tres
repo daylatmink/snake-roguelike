@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MutationData" load_steps=3 format=3 uid="uid://cpo5ba8pmar7u"]
+
+[ext_resource type="Script" path="res://scripts/mutation_data.gd" id="1_13epv"]
+[ext_resource type="Resource" uid="uid://5ld8oxl1kpip" path="res://resources/mutations/effects/SCORE_BONUS_NORMAL+1.tres" id="1_lwn6b"]
+
+[resource]
+script = ExtResource("1_13epv")
+id = "big_apples"
+name = "Big Apples"
+description = "Normal apples give +1 score"
+max_stack = 0
+required_mutations = Array[String]([])
+rarity = 0
+dna_cost = 2
+weight = 100
+effects = Array[Resource("res://scripts/mutation_effect.gd")]([ExtResource("1_lwn6b")])

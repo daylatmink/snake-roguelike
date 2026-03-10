@@ -1,0 +1,33 @@
+[gd_scene load_steps=9 format=3 uid="uid://dx8hjn4o8a3f7"]
+
+[ext_resource type="Script" path="res://scripts/snake.gd" id="1_6slul"]
+[ext_resource type="Script" path="res://scripts/spawner.gd" id="2_vldox"]
+[ext_resource type="PackedScene" uid="uid://d3coekaj3gsvj" path="res://Scene/Apple.tscn" id="3_l67qo"]
+[ext_resource type="PackedScene" uid="uid://cbgw5lsab5qw6" path="res://Scene/UI/HUD.tscn" id="4_2xhob"]
+[ext_resource type="Script" path="res://scripts/hud.gd" id="5_e0w86"]
+[ext_resource type="PackedScene" uid="uid://bxvumk7i3dc4l" path="res://Scene/UI/MutationScreen.tscn" id="5_n3lt8"]
+[ext_resource type="PackedScene" uid="uid://ccw7spfy7ik3u" path="res://Scene/UI/GameOverScreen.tscn" id="7_tkxqg"]
+[ext_resource type="Script" path="res://scripts/grid_border.gd" id="8_invx5"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Snake" type="Node2D" parent="." groups=["Snake"]]
+position = Vector2(256, 4)
+script = ExtResource("1_6slul")
+
+[node name="Spawner" type="Node" parent="." groups=["Spawner"]]
+script = ExtResource("2_vldox")
+apple_scene = ExtResource("3_l67qo")
+
+[node name="HUD" parent="." instance=ExtResource("4_2xhob")]
+script = ExtResource("5_e0w86")
+
+[node name="MutationScreen" parent="." instance=ExtResource("5_n3lt8")]
+layer = 10
+
+[node name="GameOverScreen" parent="." instance=ExtResource("7_tkxqg")]
+layer = 10
+
+[node name="GridBorder" type="Node2D" parent="."]
+position = Vector2(256, 4)
+script = ExtResource("8_invx5")
